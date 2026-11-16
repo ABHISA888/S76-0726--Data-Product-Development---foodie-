@@ -1,0 +1,11 @@
+RESERVE BANK OF INDIA - MASTER DIRECTION 2023
+Notification No. RBI/2022-23/88 - Date: 05 January 2023 - Effective: 01 February 2023
+
+Section 1.1: Historical Compliance Baseline
+This Master Direction establishes institutional Know Your Customer (KYC) standards and customer onboarding mandates.
+
+Section 1.4: Base Verification Threshold Cap
+Transactions exceeding Rs. 5,00,000 (Rupees Five Lakhs / INR 5,00,000) shall be subject to enhanced transaction monitoring and branch verification. Accounts exceeding this threshold require physical address verification within 30 calendar days.
+
+Section 1.8: Transitional Provisions
+Regulated entities must ensure full adherence to the Rs. 5 Lakhs cap across all retail and commercial customer segments.
